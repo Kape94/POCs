@@ -1,0 +1,15 @@
+# build artifacts
+build/
+
+# Qt6 binaries
+deps/
+
+# python virtual environment
+.venv
+
+# aqt install log
+aqtinstall.log
+
+# for clangd extension...
+.cache/
+compile_commands.json
